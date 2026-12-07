@@ -1,0 +1,13 @@
+{
+  "name": "onboarding-teardown",
+  "displayName": "Onboarding Teardown",
+  "version": "0.1.0",
+  "description": "Install apps on a connected iPhone, walk each onboarding to the paywall recording every screen, and analyze the flows for eight cognitive patterns.",
+  "author": {
+    "name": "onboarding-teardown contributors"
+  },
+  "homepage": "https://github.com/kma300/onboarding-teardown",
+  "repository": "https://github.com/kma300/onboarding-teardown",
+  "license": "MIT",
+  "keywords": ["onboarding", "paywall", "ux-research", "iphone", "dark-patterns"]
+}

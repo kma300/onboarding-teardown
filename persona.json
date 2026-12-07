@@ -1,0 +1,13 @@
+{
+  "firstName": "Jordan",
+  "birthYear": 1993,
+  "answers": {
+    "gender": "Prefer not to say, or the most neutral option",
+    "goal": "Stay organized and get more done each week",
+    "experience": "Some experience, not an expert",
+    "time per day": "About 10 minutes",
+    "preferred time": "Mornings",
+    "motivation": "Wants a plan that fits a busy week",
+    "how they found the app": "App Store search"
+  }
+}
